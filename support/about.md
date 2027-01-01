@@ -1,0 +1,1 @@
+Choose Help > About Death 2 Tabular and record the version. When reporting a problem, include the file format and steps that reproduce it. Remove credentials, server names and sensitive model data before sharing diagnostics.
