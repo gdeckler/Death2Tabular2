@@ -1,0 +1,234 @@
+{
+  "id": "death2tabular2",
+  "repo": "Death2Tabular2",
+  "repoId": 1505889096,
+  "ownerId": 14352511,
+  "name": "Death 2 Tabular 2",
+  "aliases": [
+    "D2T2",
+    "Tabular 2"
+  ],
+  "platform": "windows-x64",
+  "lifecycle": "public",
+  "manual": ".death2/support.json",
+  "stable": "2.0.0",
+  "versions": [
+    {
+      "label": "2.0.0",
+      "channel": "stable",
+      "commit": "bcf6b4be0d22bba7538b4f16f87d8eba061cd570",
+      "tag": null,
+      "date": null
+    }
+  ],
+  "documents": [
+    {
+      "id": "install",
+      "title": "Install or upgrade Tabular 2 on Windows",
+      "keywords": "Windows setup installer backup scope upgrade",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "installation",
+      "source": "2.0.0",
+      "scope": {
+        "exact": "2.0.0"
+      },
+      "path": "support/install.md"
+    },
+    {
+      "id": "offline",
+      "title": "Prepare offline client packages for Tabular 2",
+      "keywords": "NuGet D2T_PACKAGE_SOURCE runtime installation offline packages",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "installation",
+      "source": "2.0.0",
+      "scope": {
+        "exact": "2.0.0"
+      },
+      "path": "support/offline.md"
+    },
+    {
+      "id": "ribbon",
+      "title": "Add Tabular 2 to the Power BI Desktop ribbon",
+      "keywords": "setup All accounts External Tools registration",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "installation",
+      "source": "2.0.0",
+      "scope": {
+        "exact": "2.0.0"
+      },
+      "path": "support/ribbon.md"
+    },
+    {
+      "id": "formats",
+      "title": "Open a PBIX, BIM or TMDL model",
+      "keywords": "file formats split JSON folder Power BI template",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "2.0.0",
+      "scope": {
+        "exact": "2.0.0"
+      },
+      "path": "support/formats.md"
+    },
+    {
+      "id": "connect",
+      "title": "Connect to a running model",
+      "keywords": "local instance server address catalog live connection",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "2.0.0",
+      "scope": {
+        "exact": "2.0.0"
+      },
+      "path": "support/connect.md"
+    },
+    {
+      "id": "query",
+      "title": "Test a Live DAX connection",
+      "keywords": "connectivity query test result 42 server catalog",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "2.0.0",
+      "scope": {
+        "exact": "2.0.0"
+      },
+      "path": "support/query.md"
+    },
+    {
+      "id": "conflict",
+      "title": "Keep your edits when the server model changes",
+      "keywords": "server changed reload conflict local copy restarted port",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "troubleshooting",
+      "source": "2.0.0",
+      "scope": {
+        "exact": "2.0.0"
+      },
+      "path": "support/conflict.md"
+    },
+    {
+      "id": "rename",
+      "title": "Rename a measure or undo a rename",
+      "keywords": "measure tree F2 Ctrl Z redo dependent references",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "2.0.0",
+      "scope": {
+        "exact": "2.0.0"
+      },
+      "path": "support/rename.md"
+    },
+    {
+      "id": "backup",
+      "title": "Recover a folder backup",
+      "keywords": "restore ZIP Preserved files recovery split tables",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "2.0.0",
+      "scope": {
+        "exact": "2.0.0"
+      },
+      "path": "support/backup.md"
+    },
+    {
+      "id": "filter",
+      "title": "Find missing columns or hidden measures",
+      "keywords": "search filter object type visibility Ctrl Shift F",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "troubleshooting",
+      "source": "2.0.0",
+      "scope": {
+        "exact": "2.0.0"
+      },
+      "path": "support/filter.md"
+    },
+    {
+      "id": "suggestions",
+      "title": "Enable automatic IntelliSense in the expression editor",
+      "keywords": "automatic suggestions autocomplete Ctrl Space DAX",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "2.0.0",
+      "scope": {
+        "exact": "2.0.0"
+      },
+      "path": "support/suggestions.md"
+    },
+    {
+      "id": "format",
+      "title": "Format a DAX expression with F6",
+      "keywords": "formatter short lines Ctrl F6 editor find replace",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "2.0.0",
+      "scope": {
+        "exact": "2.0.0"
+      },
+      "path": "support/format.md"
+    },
+    {
+      "id": "perspective",
+      "title": "Can perspectives control data security?",
+      "keywords": "perspectives browsing roles visibility",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "2.0.0",
+      "scope": {
+        "exact": "2.0.0"
+      },
+      "path": "support/perspective.md"
+    },
+    {
+      "id": "bpa",
+      "title": "Run Best Practice Analyzer",
+      "keywords": "BPA findings rule F10 model",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "2.0.0",
+      "scope": {
+        "exact": "2.0.0"
+      },
+      "path": "support/bpa.md"
+    },
+    {
+      "id": "repair",
+      "title": "Repair or remove Tabular 2",
+      "keywords": "missing files uninstall receipt rollback previous installer",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "troubleshooting",
+      "source": "2.0.0",
+      "scope": {
+        "exact": "2.0.0"
+      },
+      "path": "support/repair.md"
+    },
+    {
+      "id": "about",
+      "title": "Find the installed Tabular 2 version",
+      "keywords": "About support diagnostics build file format",
+      "locale": "en",
+      "reviewed": "2027-01-01",
+      "kind": "guide",
+      "source": "2.0.0",
+      "scope": {
+        "exact": "2.0.0"
+      },
+      "path": "support/about.md"
+    }
+  ]
+}
